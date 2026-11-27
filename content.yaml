@@ -408,7 +408,7 @@ team:                                    # order: by role, as given by Lorenzo
   - group: Exploration and field operations
     members:
       - name: Carlo Urbanet
-        role: Exploration, field coordination, food and medical supplies
+        role: Exploration, field coordination, team cohesion, food and medical supplies
         line: Engineer, National Speleology Instructor (SSI), CNSAS technician. Explorations in Ethiopia, Iran, Brazil.
         photo: img/team/urbanet.webp
         consent: true
@@ -528,7 +528,7 @@ partners:                                # brochure p14
   - {name: Gruppo Grotte Brescia “Corrado Allegretti”, logo: img/logos/gbg.png, tier: groups, consent: true}
   - {name: Gruppo Speleologico Sacile, logo: img/logos/gs_sacile.png, tier: groups, consent: true}
   - {name: Università di Milano-Bicocca, logo: img/logos/bicocca.png, tier: science, consent: true}
-  - {name: Gaibana, logo: img/logos/gaibana.png, tier: technical, consent: true}
+  - {name: Gaibana, logo: img/logos/gaibana.png, tier: technical, consent: false}
   - {name: Industrial Scientific, logo: img/logos/industrial_scientific.png, tier: technical, consent: true}
 
 sponsors: []                             # 2027 sponsors, once confirmed
